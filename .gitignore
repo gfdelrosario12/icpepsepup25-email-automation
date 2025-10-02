@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Data files
+data.csv
+
+# Python cache & build files (optional but recommended if you're using Python)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
